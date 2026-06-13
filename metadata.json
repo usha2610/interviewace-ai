@@ -1,0 +1,5 @@
+{
+  "name": "InterviewAce AI",
+  "description": "A smart interview preparation agent that provides mock interviews, real-time feedback, and role-specific coaching using Gemini AI.",
+  "requestFramePermissions": ["microphone"]
+}
